@@ -1,3 +1,5 @@
+#O Código automático gerado pelo PowerBI deve ser colocado logo acima. Quando adicionamos os dados das tabelas ele cria essa parte sozinho!
+
 # Cole ou digite aqui seu código de script:
 
 import matplotlib.pyplot as plt
